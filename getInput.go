@@ -53,8 +53,3 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 
 	return toEncrypt, encoding, message
 }
-
-func main() {
-	fmt.Println(getInput())
-
-}

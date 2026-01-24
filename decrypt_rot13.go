@@ -1,6 +1,6 @@
 package main
 
-func encrypt_rot13(s string) string {
+func decrypt_rot13(s string) string {
 	runes := []rune(s)
 	box := ""
 	for _, val := range runes {

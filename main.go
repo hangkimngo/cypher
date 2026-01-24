@@ -20,7 +20,7 @@ func main() {
 			fmt.Println(decrypt_reverse(message))
 		case "ROT13":
 			fmt.Println("\nDecrypted message using ROT13:")
-			fmt.Println(decrypt_reverse(message))
+			fmt.Println(decrypt_rot13(message))
 		}
 	}
 
