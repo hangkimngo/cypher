@@ -8,9 +8,17 @@ func encrypt_reverse(s string) string {
 	}
 	encrypted := ""
 	for _, char := range ch_arr {
-		position := char - 'a'
-		shifted := 25 - position
-		encrypted += string('a' + shifted)
+		if char >= 'a' && char <= 'z' {
+			position := char - 'a'
+			shifted := 25 - position
+			encrypted += string('a' + shifted)
+		} else if char >= 'A' && char <= 'z' {
+			position := char - 'A'
+			shifted := 25 - position
+			encrypted += string('A' + shifted)
+		} else {
+			encrypted += string(char)
+		}
 	}
 
 	return encrypted

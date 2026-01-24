@@ -9,9 +9,17 @@ func decrypt_reverse(s string) string {
 	}
 	decrypted := ""
 	for _, char := range ch_arr {
-		position := char - 'a'
-		shifted := 25 - position
-		decrypted += string('a' + shifted)
+		if char >= 'a' && char <= 'z' {
+			position := char - 'a'
+			shifted := 25 - position
+			decrypted += string('a' + shifted)
+		} else if char >= 'A' && char <= 'z' {
+			position := char - 'A'
+			shifted := 25 - position
+			decrypted += string('A' + shifted)
+		} else {
+			decrypted += string(char)
+		}
 	}
 
 	return decrypted
