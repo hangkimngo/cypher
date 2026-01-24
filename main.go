@@ -9,12 +9,18 @@ func main() {
 		case "Reverse":
 			fmt.Println("\nEncrypted message using reverse:")
 			fmt.Println(encrypt_reverse(message))
+		case "ROT13":
+			fmt.Println("\nEncrypted message using ROT13:")
+			fmt.Println(encrypt_rot13(message))
 		}
 	} else if toEncrypt == false {
 		switch encoding {
 		case "Reverse":
 			fmt.Println("\nDecrypted message using reverse:")
 			fmt.Println(decrypt_reverse(message))
+		case "ROT13":
+			fmt.Println("\nDecrypted message using ROT13:")
+			fmt.Println(decrypt_rot13(message))
 		}
 	}
 
