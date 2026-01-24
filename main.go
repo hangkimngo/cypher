@@ -24,6 +24,9 @@ func main() {
 		case "ROT13":
 			fmt.Println("\nDecrypted message using ROT13:")
 			fmt.Println(decrypt_rot13(message))
+		case "Uppercase":
+			fmt.Println("\nDecrypted message using uppercase:")
+			fmt.Println(decrypt_uppercase(message))
 		}
 	}
 
