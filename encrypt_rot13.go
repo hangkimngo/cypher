@@ -1,4 +1,5 @@
 package main
+<<<<<<< HEAD
 
 func encrypt_rot13(s string) string {
 	runes := []rune(s)
@@ -15,3 +16,5 @@ func encrypt_rot13(s string) string {
 	return box
 }
 
+=======
+>>>>>>> 062931235d61d014571f63231689d4b5ee536ad4
