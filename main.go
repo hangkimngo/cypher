@@ -12,6 +12,9 @@ func main() {
 		case "ROT13":
 			fmt.Println("\nEncrypted message using ROT13:")
 			fmt.Println(encrypt_rot13(message))
+		case "Uppercase":
+			fmt.Println("\nEncrypted message using uppercase:")
+			fmt.Println(encrypt_uppercase(message))
 		}
 	} else if toEncrypt == false {
 		switch encoding {
