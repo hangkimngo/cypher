@@ -39,7 +39,6 @@ ROT13 splits alphabet into two 13 + 13 = 26, which can be represented as two lin
 | A | B | C | D | E | F | G | H | I | J | K | L | M |
 | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ | ↕ |
-| - | - | - | - | - | - | - | - | - | - | - | - | - |
 | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
 
 In ROT13 each of the letter has their on representative on the otherside for example letter A switches to N and U switches to H.
@@ -117,7 +116,7 @@ Case converter encrypts and decrypts the code from lowercase to uppercase and fr
 
 The function itself uses one library:
 
-1. strings
+* strings
 
 The function itself reads a string that is given by the user, which will be converted into runes array. Each digit will be validated one by one in a range loop. The functions .ToUpper and .ToLower used from the library "strings" converts the letters to either uppercases or lowercases. All the symbols stay the same.
 
