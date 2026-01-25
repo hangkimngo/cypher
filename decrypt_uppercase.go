@@ -11,7 +11,6 @@ func decrypt_uppercase(s string) string {
 			box += strings.ToLower(string(val))
 		} else if 'a' <= val && val <= 'z' {
 			box += strings.ToUpper(string(val))
-		}
 		} else {
 			box += string(val)
 		}

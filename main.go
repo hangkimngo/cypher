@@ -13,7 +13,7 @@ func main() {
 			fmt.Println("\nEncrypted message using ROT13:")
 			fmt.Println(encrypt_rot13(message))
 		case "Case Converter":
-			fmt.Println("\nEncrypted message using uppercase:")
+			fmt.Println("\nEncrypted message using case converter:")
 			fmt.Println(encrypt_caseconverter(message))
 		}
 	} else if toEncrypt == false {
@@ -24,8 +24,8 @@ func main() {
 		case "ROT13":
 			fmt.Println("\nDecrypted message using ROT13:")
 			fmt.Println(decrypt_rot13(message))
-		case "Uppercase":
-			fmt.Println("\nDecrypted message using uppercase:")
+		case "Case Converter":
+			fmt.Println("\nDecrypted message using case converter:")
 			fmt.Println(decrypt_uppercase(message))
 		}
 	}
