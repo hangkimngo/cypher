@@ -1,4 +1,4 @@
-# Chyper Tools
+# Cypher Tools
 
 ### Tool provides the user to: 
 
