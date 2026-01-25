@@ -4,7 +4,6 @@ import (
 	"bufio"
 	"fmt"
 	"os"
-	"strconv"
 	"strings"
 )
 
@@ -64,18 +63,22 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 		input3 = scanner.Text()
 		input3 = strings.TrimSpace(input3)
 		if input3 != "" {
-			if _, err := strconv.Atoi(input3); err != nil { //check if the message is not pure number
-				message = input3
-				break
-			} else {
-				fmt.Println("Your message contains only number. Please try with different message.")
-				continue
+
+			for _, char := range input3 {
+				if (char >= 'a' && char <= 'z') || (char >= 'A' && char <= 'Z') {
+					message = input3
+					break
+				} else {
+					continue
+				}
 			}
 
+		}
+		if message != "" {
+			break
 		}
 		fmt.Println("Invalid input. Please try again.")
 		continue
 	}
-
 	return toEncrypt, encoding, message
 }
