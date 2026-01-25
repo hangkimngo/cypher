@@ -1,23 +1,64 @@
-# Case Converter
+# Chyper Tools
 
-### Uppercase provides the user to: 
+### Tool provides the user to: 
 
-1. Encrypt their input from lowercase to uppercase and from uppercase to lowercase. It changes each alphabetical lowercase letter into an uppercase letter and vice versa. 
-2. Decrypt their input from uppercase to lowercase and from lowercase to uppercase. It changes each alphabetical lowercase letter into an uppercase letter and vice versa. 
+1. ROT13
+    * Encrypts the input using the ROT13 technique, which shifts each letter 13 places forward in the alphabet.
+    * Decrypts the input by shifting the letters another 13 places forward to restore their original position.
+2. Reverse alphabet
+    * Encrypts the input by swapping each letter with its corresponding letter from the opposite end of the alphabet (e.g., A becomes Z).
+    * Decrypts the input by reversing the process to return the letters to their original state.
+3. Case Converter
+    * Converts lowercase letters to uppercase and uppercase letters to lowercase. 
+    * Reverses the conversion, changing uppercase back to lowercase and vice versa.
 
 All the symbols stay the way they are.
 
-## The Usage Of The Tool
+## The Usage Of The Tools
 
-The tool is used for converting a string/input all alphabetical letters into either uppercases or lowercases.
+### ROT13
 
-### Example usage for Encrypting the input from lowercase to uppercase
+This tool converts text by shifting every letter 13 places forward in the alphabet.
+
+#### Example usage for Encrypting the input by using ROT13
+
+|     Input     |     Output    |
+| ------------- | ------------- |
+| Example text! | Rknzcyr grkg! |
+
+#### Example usage for Deccrypting the input by using ROT13
+
+|     Input     |     Output    |
+| ------------- | ------------- |
+| Rknzcyr grkg! | Example text! |
+
+### Reverse Alphabet
+
+This tool converts each letter into its counterpart from the opposite end of the alphabet (e.g., A becomes Z, and B becomes Y).
+
+#### Example usage for Encrypting the input by using Reverse Alphabet
+
+|     Input     |     Output    |
+| ------------- | ------------- |
+| Example text! | Vcznkov gvcg! |
+
+#### Example usage for Decrypting the input by using Reverse Alphabet
+
+|     Input     |     Output    |
+| ------------- | ------------- |
+| Vcznkov gvcg! | Example text! |
+
+### Case Converter
+
+This tool toggles the capitalization of the text, converting all lowercase letters to uppercase and vice versa.
+
+#### Example usage for Encrypting the input by using Case Converter
 
 |     Input     |     Output    |
 | ------------- | ------------- |
 | Example text! | eXAMPLE TEXT! |
 
-### Example usage for Decrypting the input from uppercase to lowercase
+#### Example usage for Decrypting the input by using Case Converter
 
 |     Input     |     Output    |
 | ------------- | ------------- |
