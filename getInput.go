@@ -36,7 +36,7 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 	input2 = strings.TrimSpace(input2)
 	number2, _ := strconv.Atoi(input2)
 	for number2 != 1 && number2 != 2 && number2 != 3 {
-		fmt.Println("\nSelect cypher (1/2):\n1. ROT13.\n2. Reverse.\n3. Uppercase.")
+		fmt.Println("\nSelect cypher (1/2):\n1. ROT13.\n2. Reverse.\n3. Case Converter.")
 		input2, _ = reader.ReadString('\n')
 		input2 = strings.TrimSpace(input2)
 		number2, _ = strconv.Atoi(input2)
@@ -46,7 +46,7 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 	} else if number2 == 2 {
 		encoding = "Reverse"
 	} else if number2 == 3 {
-		encoding = "Uppercase"
+		encoding = "Case Converter"
 	}
 	//Step3
 	fmt.Println("\nEnter the message:")
