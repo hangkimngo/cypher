@@ -29,6 +29,9 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 				toEncrypt = false
 				break
 			}
+		} else if input1 == "" {
+			fmt.Println("Empty input. Please try again.")
+			continue
 		}
 		fmt.Println("Invalid input. Please try again.")
 		continue
@@ -36,7 +39,7 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 
 	//Step2: Encryption type
 	for {
-		fmt.Println("\n\nSelect cypher (1/2):\n1. ROT13.\n2. Reverse.\n3. Case Converter.")
+		fmt.Println("\nSelect cypher (1/2):\n1. ROT13.\n2. Reverse.\n3. Case Converter.")
 		scanner.Scan()
 		input2 = scanner.Text()
 		input2 = strings.TrimSpace(input2)
@@ -51,7 +54,11 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 				encoding = "Case Converter"
 				break
 			}
+		} else if input2 == "" {
+			fmt.Println("Empty input. Please try again.")
+			continue
 		}
+
 		fmt.Println("Invalid input. Please try again.")
 		continue
 	}
@@ -73,11 +80,15 @@ func getInput() (toEncrypt bool, encoding string, message string) {
 				}
 			}
 
+		} else if input3 == "" {
+			fmt.Println("Empty input. Please try again.")
+			continue
 		}
+
 		if message != "" {
 			break
 		}
-		fmt.Println("Invalid input. Please try again.")
+		fmt.Println("Invalid input. Please try again with different message containing alphabet letters.")
 		continue
 	}
 	return toEncrypt, encoding, message
